@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Split The Image</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header> <!-- This is my header section-->
+		<div class="title-row">
+			<div class="scissor-container">
+				<svg class="scissor" 
+					xmlns="http://www.w3.org/2000/svg" 
+					width="96" 
+					height="96" 
+					viewBox="0 0 24 24" 
+					fill="none" 
+					stroke="currentColor" 
+					stroke-width="2" 
+					stroke-linecap="round" 
+					stroke-linejoin="round"
+				> <!-- Scissor Icon -->
+					<circle cx="6" cy="6" r="3"></circle>
+					<circle cx="6" cy="18" r="3"></circle>
+					<line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+					<line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+					<line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+				</svg>
+			</div>
+			<h1 id="heading">Split The Image</h1>
+		</div>
+			<p id="description">Import your photo down below and crop the image in halfs!</p>
+	</header>
+	<main>
+		<div id="input-container">
+			<input id="input" type="file" accept="image/*">
+		</div>
+		<button id="splitImage">Split Image</button>
+		<canvas id="leftCanvas"></canvas>
+		<canvas id="rightCanvas"></canvas>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>

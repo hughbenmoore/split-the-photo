@@ -1,0 +1,101 @@
+body {
+	font-family: 'Brush Script MT', cursive;
+	background-color: #FCEEA7;
+}
+
+.scissor-container {
+	display: inline-block;
+	cursor: pointer;
+}
+
+.scissor {
+	stroke-width: 2px;
+	fill: none;
+	transform-origin: center;
+}
+
+.scissor-container:hover .scissor {
+	animation: slice 0.6s ease forwards;
+}
+
+@keyframes slice {
+	0% {
+		transform: rotate(0deg) translateX(0);
+    }
+    30% {
+    	transform: rotate(-15deg) translateX(5px);
+    }
+    60% {
+    	transform: rotate(10deg) translateX(10px);
+    }
+    100% {
+    	transform: rotate(0deg) translateX(0);
+    }
+}
+
+header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	
+}
+
+
+.title-row {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	margin-top: 48px;
+}
+
+#description {
+	text-align: center;
+	font-size: 24px;
+}
+
+#heading {
+	font-size: 72px;
+	margin: auto;
+}
+
+#input-container {
+	height: 400px;
+	width: 600px;
+	border: black dotted 2px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin: auto;
+	margin-top: 40px;
+	overflow: hidden;
+}
+
+input {
+	margin-top: 150px;
+	margin-left: 7rem;
+	color: red;
+	font-size: 16px;
+	font-family: 'Brush Script MT', cursive;
+	cursor: pointer;
+}
+
+#splitImage {
+	display: flex;
+	margin: auto;
+	margin-top: 40px;
+	height: 60px;
+	width: 120px;
+	justify-content: center;
+	align-items: center;
+	font-family: 'Brush Script MT', cursive;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+canvas {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
